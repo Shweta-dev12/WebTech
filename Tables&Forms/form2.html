@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Application Form</h1>
+    <form action="">
+      <label for="first name">First Name :</label>
+      <input type="text" id="first name" name="first name" />
+      <label for="last name">Last Name :</label>
+      <input type="text" name="last name" id="last name" />
+      <br />
+      <br />
+      <label for="DOB">Date of Birth : </label>
+      <input type="date" name="DOB" id="DOB" /> 
+
+      <label for="Age">Age :</label>
+      <input type="number" name="Age" id="Age" /> <br />
+      <br />
+      <label for="gender">Gender :</label>
+      <select name="gender" id="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="others">Others</option>
+      </select>
+
+      <label for="email">Email Address :</label>
+      <input
+        type="email"
+        name="email"
+        id="email"
+        placeholder="Enter Email Address"
+      />
+      <br />
+      <br />
+      <label for="positions">Positions Available :</label>
+      <div id="positions">
+        <input
+          type="radio"
+          name="positions"
+          id="Junior Developer"
+          value="Junior Developer"
+        />
+        <label for="Junior Developer">Junior Developer</label>
+
+        <input
+          type="radio"
+          name="positions"
+          id="Mid-level Developer"
+          value="Mid-level Developer"
+        />
+        <label for="Mid-level Developer">Mid-level Developer</label>
+
+        <input
+          type="radio"
+          name="positions"
+          id="Senior Developer"
+          value="Senior Developer"
+        />
+        <label for="Senior Developer">Senior Developer</label>
+      </div>
+      <br /> 
+       <label for="skills">Programming Languages :</label>
+      <div id="skills">
+        <input type="checkbox" name="skills" id="java" value="java" />
+        <label for="java">Java</label>
+
+        <input type="checkbox" name="skills" id="javascript" value="javascript" />
+        <label for="javascript">Javascript</label>
+
+        <input type="checkbox" name="skills" id="python" value="python" />
+        <label for="python">Python</label>
+        <br /> <br />
+
+        <label for="password">Password :</label>
+      <input type="password" name="password" id="password" />
+      <label for="password"> Confirm Password :</label>
+      <input type="password" name="password" id="password" />
+      <br /> <br />
+      <button type="submit">Log in</button>
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>

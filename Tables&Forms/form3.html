@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Registration Form</h1>
+    <form action="">
+      <label for="first name">First Name :</label>
+      <input
+        type="text"
+        id="first name"
+        name="first name"
+        placeholder="Enter First Name"
+      />
+      <br />
+
+      <label for="last name">Last Name :</label>
+      <input
+        type="text"
+        name="last name"
+        id="last name"
+        placeholder="Enter Last Name"
+      />
+      <br />
+
+      <label for="email">Email :</label>
+      <input
+        type="email"
+        name="email"
+        id="email"
+        placeholder="Enter Email Address"
+      />
+      <br />
+
+      <label for="password">Password :</label>
+      <input type="password" name="password" id="password" />
+      <br />
+
+      <label for="gender">Select Gender</label>
+      <div id="gender">
+        <input type="radio" name="gender" id="male" value="male" />
+        <label for="male">Male</label>
+        <br />
+
+        <input type="radio" name="gender" id="female" />
+        <label for="female">Female</label>
+        <br />
+
+        <input type="radio" name="gender" id="others" value="others" />
+        <label for="others">Others</label>
+        <br />
+      </div>
+      <label for="Age">Age :</label>
+      <input type="number" name="Age" id="Age" /> <br />
+      <br />
+
+      <label for="preference">Preferences :</label>
+      <div id="preference">
+        <input
+          type="checkbox"
+          name="preference"
+          id="acrylic painting"
+          value="acrylic painting"
+        />
+        <label for="acrylic painting">Acrylic Painting</label>
+        <br />
+
+        <input
+          type="checkbox"
+          name="preference"
+          id="oil painting"
+          value="oil painting"
+        />
+        <label for="oil painting">Oil Painting</label>
+        <br />
+
+        <input
+          type="checkbox"
+          name="preference"
+          id="water color painting"
+          value="water color painting"
+        />
+        <label for="water color painting">Water Color Painting</label>
+      </div>
+      <br />
+      <label for="occupation">Select occupation</label>
+      <select name="occupation" id="occupation">
+        <option value="Student">Student</option>
+        <option value="Engineer">Engineer</option>
+        <option value="Doctor">Doctor</option>
+      </select>
+      <br />
+
+      <label for="messege">Bio</label>
+      <textarea
+        name="message"
+        id="message"
+        cols="30"
+        rows="10"
+        placeholder="Share few lines about yourself..."
+        style="resize: none"
+      ></textarea>
+      <br />
+
+      <button type="reset">RESET</button>
+      <button type="submit">SUBMIT</button>
+    </form>
+  </body>
+</html>
+cv

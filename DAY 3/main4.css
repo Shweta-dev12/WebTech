@@ -1,0 +1,29 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.flexcontainer {
+  width: 80%;
+  height: 90vh;
+  border: 1px solid black;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  flex-direction: row-reverse;
+  flex-direction: column-reverse;
+  align-items: center;
+  align-items: end;
+  align-items: start;
+  justify-content: start;
+  justify-content: center;
+  justify-content: end;
+  justify-content: space-between;
+  justify-content: space-around;
+  justify-content: space-evenly;
+  gap: 30px;
+}
+.flex-items {
+  height: 150px;
+  width: 150px;
+}

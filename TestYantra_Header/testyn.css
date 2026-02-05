@@ -1,0 +1,131 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Apply basic body styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* Container to center and manage layout */
+.main-container {
+  width: 100%;
+}
+
+/* Header Styles */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #f5f5f5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo Area */
+.a1 img {
+  height: 50px;
+  width: auto;
+}
+
+/* Navigation Menu */
+.a2 ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.a2 ul li {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.a2 ul li:hover {
+  color: #0077cc;
+}
+
+/* Button Styles */
+.sub-header:last-child button {
+  padding: 10px 20px;
+  font-size: 15px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.sub-header:last-child button:hover {
+  background-color: #005fa3;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .a2 ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+/* *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main-container{
+    width: 100vw;
+    height: 100vh;
+}
+header{
+    background: yellow;
+    height: 100px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 100px;
+}
+header img{
+    margin-top: 25px;
+    /* width: 55%; */
+/* }
+a1{
+    width: 55%;
+
+}
+a2{
+    width: 35%;
+}
+a3{
+    width: 10%;
+}
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: end;
+    align-items: center;
+    background: red;
+    width: 100%;
+}
+ul li{
+    /* height: 35%; */
+    height: 100px;
+    width: 100%;
+
+} */ */

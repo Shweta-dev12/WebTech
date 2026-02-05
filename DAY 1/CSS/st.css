@@ -1,0 +1,130 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+
+}
+.container{
+    width: 100%;
+}
+span{
+    display: inline-block;
+    height: 200px;
+    width: 300px;
+    border: 1px solid black
+    ;
+}
+.container>article{
+    width: 80%;
+    margin: 50px auto;
+}
+table{
+    width: 100%;
+}
+table,tr,th,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 15px 20px;
+
+}
+th{
+    background: purple;
+    color: white;
+
+}
+ 
+ 
+ 
+ /* body{
+    height: 100vh;
+    width: 100vw;
+    background-color: red;
+    background: red;
+    background: linear-gradient(to right bottom,red green blue,pink);
+
+  }
+  .container{
+    height: 500px;
+    width: 800px;
+    border: 1px solid black;
+    background-image: url();
+    background-size: 800px;
+    background-size: contain;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+  
+  
+  /* html{
+    font-size: 20px;
+  }
+  *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  .container{
+    height: 50mm;
+    width: 50mm;
+    height: 5cm;
+    width: 5cm;
+    height: 3in;
+    width: 3in;
+    height: 200px;
+    width: 200px;
+    height: 150pt;
+    width: 150pt;
+    height: 30pc;
+    width: 30pc;
+    background: red;
+    font-size: 1.5rem;
+
+  }
+  .para{
+    font-size: 1.5rem;
+  }
+  .demo{
+    height: 600px;
+    width: 800px;
+    height: 80vh;
+    width: 80vw;
+    background: green
+
+  }
+  .demo > section{
+    height: 80%;
+    width: ;
+
+  }
+
+
+
+/* input [type="text"]{
+    background: red;
+    color: white;
+}
+input[required]{
+    background: green;
+    color: white;
+}
+.head::first-letter{
+    color: red;
+}
+.para::first-line{
+    background: yellow;
+}
+.head::before{
+    content:"WELCOM?E"
+}
+.head:: ::after{
+    content: "class";
+
+}
+.para::selection{
+    background: gray;
+    color: #ffffff;
+}
+ol>li::marker{
+    color:red:
+} */ */ */
